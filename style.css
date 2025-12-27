@@ -1,0 +1,71 @@
+body {
+    background: #f2f4f8;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 900px;
+    background: #fff;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.summary {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+.card {
+    flex: 1;
+    margin: 5px;
+    padding: 15px;
+    color: white;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.income { background: #27ae60; }
+.expense { background: #e74c3c; }
+.balance { background: #2980b9; }
+
+form {
+    display: grid;
+    gap: 10px;
+}
+
+input, select, button {
+    padding: 10px;
+    font-size: 15px;
+}
+
+button {
+    background: #34495e;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+
+.edit-btn {
+    background: orange;
+    color: white;
+    padding: 5px;
+    cursor: pointer;
+}

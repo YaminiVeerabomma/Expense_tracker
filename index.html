@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>Expense Tracker</h1>
+
+    <!-- SUMMARY -->
+    <div class="summary">
+        <div class="card income">
+            <h3>Total Income</h3>
+            <p id="totalIncome">₹0</p>
+        </div>
+        <div class="card expense">
+            <h3>Total Expense</h3>
+            <p id="totalExpense">₹0</p>
+        </div>
+        <div class="card balance">
+            <h3>Balance</h3>
+            <p id="balance">₹0</p>
+        </div>
+    </div>
+
+    <!-- FORM -->
+    <form id="transactionForm">
+        <h2>Add Transaction</h2>
+
+        <input type="date" id="date" required>
+
+        <input type="text" id="subject" placeholder="Subject (Eg: Birthday Party)" required>
+
+        <select id="category" required>
+            <option value="">Select Category</option>
+            <option>Food</option>
+            <option>Travel</option>
+            <option>Shopping</option>
+            <option>Entertainment</option>
+            <option>Education</option>
+            <option>Other</option>
+        </select>
+
+        <input type="number" id="amount" placeholder="Amount" required>
+
+        <select id="type">
+            <option value="income">Income</option>
+            <option value="expense">Expense</option>
+        </select>
+
+        <button type="submit">Save Transaction</button>
+    </form>
+
+    <!-- TRANSACTION HISTORY -->
+    <h2>Transaction History</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Subject</th>
+                <th>Category</th>
+                <th>Amount</th>
+                <th>Edit</th>
+            </tr>
+        </thead>
+        <tbody id="history"></tbody>
+    </table>
+
+    <!-- CHART -->
+    <h2>Expense Analysis</h2>
+    <canvas id="expenseChart"></canvas>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
